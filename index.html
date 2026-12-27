@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <!-- ALTERAR: título e descrição (aparecem no Google e na prévia do link).
+       Precisam ser editados aqui, pois robôs nem sempre executam o JavaScript. -->
+  <title>NOME PROVISÓRIO | Oficina mecânica em São José do Rio Preto - SP</title>
+  <meta name="description" content="Oficina mecânica em São José do Rio Preto. Atendimento próximo, conhecimento técnico e responsabilidade em cada serviço.">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="NOME PROVISÓRIO | Oficina mecânica em São José do Rio Preto">
+  <meta property="og:description" content="Atendimento próximo, conhecimento técnico e responsabilidade em cada serviço.">
+  <!-- Depois de publicar, adicione: <meta property="og:image" content="https://SEU-SITE/assets/img/compartilhar.jpg"> -->
+  <meta name="theme-color" content="#101D30">
+  <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <a class="skip" href="#conteudo">Pular para o conteúdo</a>
+
+  <header class="topo">
+    <div class="wrap topo__in">
+      <a class="marca" href="#inicio" data-config="businessName">NOME PROVISÓRIO</a>
+      <button class="menu-btn" type="button" aria-expanded="false" aria-controls="menu">
+        <span class="sr">Menu</span><i></i><i></i><i></i>
+      </button>
+      <nav id="menu" class="menu" aria-label="Principal">
+        <a href="#sobre">A oficina</a>
+        <a href="#servicos">Serviços</a>
+        <a href="#videos">Vídeos</a>
+        <a href="#diferenciais">Como trabalhamos</a>
+        <a href="#contato">Contato</a>
+        <a class="btn btn--azul" data-whatsapp href="#contato">Solicitar orçamento</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="conteudo">
+    <!-- 1. APRESENTAÇÃO -->
+    <section id="inicio" class="hero">
+      <div class="wrap hero__in">
+        <div>
+          <p class="selo"><span data-config="businessName">NOME PROVISÓRIO</span> · Rio Preto - SP</p>
+          <h1>Seu veículo merece atenção de quem <em>entende de mecânica.</em></h1>
+          <p class="lead">Atendimento próximo, conhecimento técnico e responsabilidade em cada serviço.</p>
+          <div class="acoes">
+            <a class="btn btn--azul" data-whatsapp href="#contato">Solicitar orçamento</a>
+            <a class="btn btn--linha" href="#servicos">Conhecer nossos serviços</a>
+          </div>
+        </div>
+        <figure class="hero__foto">
+          <img data-img="hero" src="assets/img/hero.svg" alt="Mecânico inspecionando o motor de um carro (imagem ilustrativa)" width="900" height="1100" fetchpriority="high">
+          <figcaption>Imagem ilustrativa</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <!-- 2. SOBRE -->
+    <section id="sobre" class="secao">
+      <div class="wrap">
+        <div class="cabeca">
+          <p class="selo">A oficina</p>
+          <h2>Dois mecânicos, com a mão no seu carro</h2>
+          <!-- ALTERAR: texto institucional (provisório) -->
+          <p>Somos uma oficina independente que está começando em São José do Rio Preto. Aqui você conversa direto com quem vai trabalhar no seu veículo: explica o que está acontecendo, tira dúvidas e entende o que precisa ser feito.</p>
+        </div>
+        <div id="lista-profissionais" class="profissionais"></div>
+      </div>
+    </section>
+
+    <!-- 3. SERVIÇOS -->
+    <section id="servicos" class="secao secao--gelo">
+      <div class="wrap">
+        <div class="cabeca">
+          <p class="selo">Serviços</p>
+          <h2>Como podemos ajudar</h2>
+          <p>Não sabe qual é o problema? Conte o que você percebeu no carro e conversamos sobre a avaliação.</p>
+        </div>
+        <ul id="lista-servicos" class="servicos"></ul>
+        <div class="centro"><a class="btn btn--azul" data-whatsapp href="#contato">Perguntar sobre um serviço</a></div>
+      </div>
+    </section>
+
+    <!-- 4. VÍDEOS -->
+    <section id="videos" class="secao secao--navy">
+      <div class="wrap">
+        <div class="cabeca">
+          <p class="selo">Conhecimento na prática</p>
+          <h2>Veja como a gente pensa mecânica</h2>
+          <p>Vídeos sobre serviços, cuidados e curiosidades automotivas, gravados por quem trabalha na oficina.</p>
+        </div>
+        <ul id="lista-videos" class="videos"></ul>
+        <div class="centro"><a class="btn btn--claro" data-instagram href="#contato">Acompanhar no Instagram</a></div>
+      </div>
+    </section>
+
+    <!-- 5. DIFERENCIAIS -->
+    <section id="diferenciais" class="secao">
+      <div class="wrap">
+        <div class="cabeca">
+          <p class="selo">Como trabalhamos</p>
+          <h2>Conversa clara antes, cuidado durante</h2>
+        </div>
+        <ul id="lista-diferenciais" class="diferenciais"></ul>
+      </div>
+    </section>
+
+    <!-- 6. CONTATO -->
+    <section id="contato" class="secao contato">
+      <div class="wrap contato__in">
+        <div>
+          <h2>Precisando de atenção para o seu veículo?</h2>
+          <p>Entre em contato, explique o que está acontecendo e converse com nossos profissionais sobre a melhor maneira de avaliar seu veículo.</p>
+          <a class="btn btn--claro btn--grande" data-whatsapp href="#contato">Falar com um mecânico</a>
+        </div>
+        <dl class="dados">
+          <div><dt>WhatsApp</dt><dd><a data-whatsapp data-config="whatsappDisplay" href="#contato">A definir</a></dd></div>
+          <div><dt>Instagram</dt><dd><a data-instagram data-config="instagramHandle" href="#contato">A definir</a></dd></div>
+          <div><dt>Endereço</dt><dd data-config="address">ENDEREÇO A DEFINIR</dd></div>
+          <div><dt>Horário</dt><dd data-config="openingHours">HORÁRIOS A DEFINIR</dd></div>
+        </dl>
+      </div>
+    </section>
+  </main>
+
+  <footer class="rodape">
+    <div class="wrap rodape__in">
+      <div>
+        <p class="marca" data-config="businessName">NOME PROVISÓRIO</p>
+        <p>Oficina mecânica independente, com atendimento direto pelos profissionais.</p>
+        <p>Atendimento em <span data-config="city">São José do Rio Preto - SP</span></p>
+      </div>
+      <nav aria-label="Rodapé">
+        <a href="#sobre">A oficina</a><a href="#servicos">Serviços</a><a href="#videos">Vídeos</a><a href="#contato">Contato</a>
+      </nav>
+      <nav aria-label="Redes">
+        <a data-whatsapp href="#contato">WhatsApp</a><a data-instagram href="#contato">Instagram</a>
+      </nav>
+    </div>
+    <p class="wrap direitos">© <span id="ano"></span> <span data-config="businessName">NOME PROVISÓRIO</span>. Todos os direitos reservados.</p>
+  </footer>
+
+  <a class="zap-fixo" data-whatsapp href="#contato">Orçamento pelo WhatsApp</a>
+  <noscript><p class="wrap">Ative o JavaScript para ver os serviços, vídeos e contatos.</p></noscript>
+</body>
+</html>
